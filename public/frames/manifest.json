@@ -1,0 +1,7 @@
+{
+  "fps" : 24,
+  "frameCount" : 96,
+  "height" : 900,
+  "pattern" : "/frames/frame_%04d.webp",
+  "width" : 1600
+}
