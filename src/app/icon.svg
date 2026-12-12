@@ -21,22 +21,35 @@
   <circle cx="32" cy="32" r="23.5" stroke="#d4b9bf" stroke-opacity="0.45" stroke-width="1.25" />
   <circle cx="32" cy="32" r="22" fill="url(#wax-well)" stroke="#684b52" stroke-opacity="0.45" stroke-width="1" />
 
-  <!-- Subtle brass crest star/dot above monogram -->
-  <circle cx="32" cy="15.5" r="1.75" fill="#e8d8ba" />
+  <!-- Botanical stem & leaves -->
+  <path
+    d="M32 33.5Q32.2 41 31.5 47.5"
+    stroke="#fbf9f5"
+    stroke-opacity="0.92"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M31.8 42C26.5 41.6 22.8 39 22.4 35.8C26 36.1 29.8 38.6 31.8 42Z"
+    fill="#f5f2eb"
+    fill-opacity="0.9"
+  />
+  <path
+    d="M32.1 43.2C37.4 42.7 41 40.1 41.4 37C37.8 37.4 34.1 39.8 32.1 43.2Z"
+    fill="#f5f2eb"
+    fill-opacity="0.9"
+  />
 
-  <!-- Crisp serif-inspired AV monogram in warm alabaster -->
-  <path
-    d="M17.5 41L24.25 22L31 41M19.8 35H28.7"
-    stroke="#fbf9f5"
-    stroke-width="3"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-  <path
-    d="M33 22L39.75 41L46.5 22"
-    stroke="#fbf9f5"
-    stroke-width="3"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
+  <!-- 5-petal embossed wildflower -->
+  <g fill="#fbf9f5" fill-opacity="0.95">
+    <ellipse cx="32" cy="18.2" rx="4.2" ry="6.2" />
+    <ellipse cx="32" cy="18.2" rx="4.2" ry="6.2" transform="rotate(72 32 27)" />
+    <ellipse cx="32" cy="18.2" rx="4.2" ry="6.2" transform="rotate(144 32 27)" />
+    <ellipse cx="32" cy="18.2" rx="4.2" ry="6.2" transform="rotate(216 32 27)" />
+    <ellipse cx="32" cy="18.2" rx="4.2" ry="6.2" transform="rotate(288 32 27)" />
+  </g>
+
+  <!-- Warm antique-gold flower center -->
+  <circle cx="32" cy="27" r="4" fill="#ebd4a2" />
+  <circle cx="32" cy="27" r="1.6" fill="#b89352" />
 </svg>
