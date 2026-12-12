@@ -48,7 +48,7 @@ export const COLLECTION_PRODUCTS: Product[] = [
       "Turned antique-finish solid brass handle",
       "2 × flexible mauve & beeswax sealing sticks",
     ],
-    image: "/frames/frame_0068.webp",
+    image: "/images/start-frame.jpg",
   },
   {
     id: "deckle-cotton-letter-set",

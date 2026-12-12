@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { type MouseEvent, useCallback, useEffect, useRef, useState } from "react";
 import { HERO_SUITE_PRODUCT } from "@/lib/catalog";
 import {
   computeBeatOpacity,
@@ -65,22 +65,26 @@ export function ScrollUnboxingHero({
   const [isBeat1Active, setIsBeat1Active] = useState(true);
   const [isBeat4Active, setIsBeat4Active] = useState(false);
 
-  const handleScrollCueClick = useCallback(() => {
-    const sectionEl = sectionRef.current;
-    const stickyEl = stickyRef.current;
-    if (!sectionEl || !stickyEl) {
-      return;
-    }
+  const handleScrollCueClick = useCallback(
+    (event: MouseEvent<HTMLButtonElement>) => {
+      event.currentTarget.blur();
+      const sectionEl = sectionRef.current;
+      const stickyEl = stickyRef.current;
+      if (!sectionEl || !stickyEl) {
+        return;
+      }
 
-    const sectionTop = sectionEl.getBoundingClientRect().top + window.scrollY;
-    const travel = Math.max(0, sectionEl.offsetHeight - stickyEl.offsetHeight);
-    const destination = sectionTop + travel * 0.36;
+      const sectionTop = sectionEl.getBoundingClientRect().top + window.scrollY;
+      const travel = Math.max(0, sectionEl.offsetHeight - stickyEl.offsetHeight);
+      const destination = sectionTop + travel * 0.36;
 
-    window.scrollTo({
-      top: destination,
-      behavior: reducedMotionRef.current ? "auto" : "smooth",
-    });
-  }, []);
+      window.scrollTo({
+        top: destination,
+        behavior: reducedMotionRef.current ? "auto" : "smooth",
+      });
+    },
+    []
+  );
 
   useEffect(() => {
     const sectionEl = sectionRef.current;
@@ -497,12 +501,12 @@ export function ScrollUnboxingHero({
           ref={beat1Ref}
           className="pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-between opacity-100"
         >
-          <div className="w-full bg-gradient-to-b from-[#f5f2eb]/85 via-[#f5f2eb]/40 to-transparent px-6 pt-20 pb-8 text-center sm:pt-24">
-            <div className="mx-auto max-w-2xl">
+          <div className="w-full bg-gradient-to-b from-[#f5f2eb]/85 via-[#f5f2eb]/40 to-transparent px-6 pt-20 pb-8 text-center sm:pt-20">
+            <div className="mx-auto max-w-4xl">
               <p className="font-sans text-[11px] font-medium uppercase tracking-[0.26em] text-[#8b7246] sm:text-xs">
                 Sun &amp; Moon · Autumn Press
               </p>
-              <h1 className="mt-2 font-serif text-3xl font-normal leading-[1.08] tracking-[-0.015em] text-[#2c2420] sm:text-5xl md:text-[3.35rem]">
+              <h1 className="mt-1.5 font-serif text-3xl font-normal leading-[1.08] tracking-[-0.015em] text-[#2c2420] sm:text-5xl md:text-[3.35rem]">
                 Unseal Something Worth Keeping
               </h1>
             </div>
