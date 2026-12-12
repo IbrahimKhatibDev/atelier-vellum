@@ -1,5 +1,7 @@
 # Atelier Vellum — Luxury Handmade Botanical Stationery Storefront
 
+**Live Site:** https://atelier-vellum-ten.vercel.app
+
 A scroll-animated Next.js App Router ecommerce storefront for **Atelier Vellum**, built around an Apple-style **24fps HTML5 `<canvas>` unboxing sequence** (96 WebP frames extracted from a Google Flow / Omni 1.2 Flash studio clip) paired with an editorial luxury stationery catalog and accessible slide-over shopping bag.
 
 ---
