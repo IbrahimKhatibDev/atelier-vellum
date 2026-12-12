@@ -5,6 +5,27 @@ import { useCart } from "@/context/CartContext";
 
 const FREE_SHIPPING_THRESHOLD = 75;
 
+const FOCUSABLE_SELECTOR = [
+  "a[href]",
+  "button:not([disabled])",
+  "input:not([disabled])",
+  "select:not([disabled])",
+  "textarea:not([disabled])",
+  '[tabindex]:not([tabindex="-1"])',
+].join(", ");
+
+function getFocusableElements(container: HTMLElement): HTMLElement[] {
+  return Array.from(
+    container.querySelectorAll<HTMLElement>(FOCUSABLE_SELECTOR)
+  ).filter(
+    (element) =>
+      element.getAttribute("aria-hidden") !== "true" &&
+      (element.offsetWidth > 0 ||
+        element.offsetHeight > 0 ||
+        element.getClientRects().length > 0)
+  );
+}
+
 export function CartDrawer() {
   const {
     items,
@@ -19,6 +40,7 @@ export function CartDrawer() {
   } = useCart();
 
   const [checkoutSubmitted, setCheckoutSubmitted] = useState(false);
+  const dialogRef = useRef<HTMLElement | null>(null);
   const closeButtonRef = useRef<HTMLButtonElement | null>(null);
   const previousFocusRef = useRef<HTMLElement | null>(null);
   const titleId = useId();
@@ -44,6 +66,45 @@ export function CartDrawer() {
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
         closeCart();
+        return;
+      }
+
+      if (event.key !== "Tab") {
+        return;
+      }
+
+      const dialogEl = dialogRef.current;
+      if (!dialogEl) {
+        return;
+      }
+
+      const focusables = getFocusableElements(dialogEl);
+      if (focusables.length === 0) {
+        event.preventDefault();
+        dialogEl.focus();
+        return;
+      }
+
+      const firstFocusable = focusables[0];
+      const lastFocusable = focusables[focusables.length - 1];
+      const activeEl = document.activeElement;
+      const isInsideDialog =
+        activeEl instanceof HTMLElement && dialogEl.contains(activeEl);
+
+      if (!isInsideDialog) {
+        event.preventDefault();
+        (event.shiftKey ? lastFocusable : firstFocusable).focus();
+        return;
+      }
+
+      if (event.shiftKey) {
+        if (activeEl === firstFocusable || activeEl === dialogEl) {
+          event.preventDefault();
+          lastFocusable.focus();
+        }
+      } else if (activeEl === lastFocusable) {
+        event.preventDefault();
+        firstFocusable.focus();
       }
     };
 
@@ -86,10 +147,12 @@ export function CartDrawer() {
 
       {/* Slide-over drawer */}
       <aside
+        ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}
-        className="cart-drawer-enter relative z-10 flex h-full w-full max-w-md flex-col border-l border-[#2c2420]/12 bg-[#f5f2eb] text-[#2c2420] shadow-[-16px_0_48px_rgba(44,36,32,0.14)]"
+        tabIndex={-1}
+        className="cart-drawer-enter relative z-10 flex h-full w-full max-w-md flex-col border-l border-[#2c2420]/12 bg-[#f5f2eb] text-[#2c2420] shadow-[-16px_0_48px_rgba(44,36,32,0.14)] focus:outline-none"
       >
         {/* Header */}
         <div className="flex items-center justify-between border-b border-[#2c2420]/10 px-6 py-5">
