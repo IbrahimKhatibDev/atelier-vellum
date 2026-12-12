@@ -14,7 +14,7 @@ export function Footer() {
               Botanical Paper &amp; Brass Studio
             </p>
             <p className="mt-2 font-serif text-3xl font-normal tracking-[0.06em] text-[#2c2420]">
-              Sun &amp; Moon
+              Atelier Vellum
             </p>
             <p className="mt-3 font-sans text-xs leading-relaxed text-[#6b5e57] sm:text-sm">
               Small-batch correspondence suites pulled from 100% cotton rag,
@@ -53,7 +53,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col justify-between gap-3 border-t border-[#2c2420]/10 pt-6 font-sans text-[11px] text-[#6b5e57] sm:flex-row sm:items-center">
-          <p>© {new Date().getFullYear()} Sun &amp; Moon Stationery. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Atelier Vellum Stationery. All rights reserved.</p>
           <p>Plastic-free linen packaging · Crafted for unhurried letters</p>
         </div>
       </div>

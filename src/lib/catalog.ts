@@ -27,7 +27,7 @@ export const HERO_SUITE_PRODUCT: Product = {
   details: [
     "6 × 300gsm deckle-edge cotton cards",
     "6 × hand-torn dusty mauve envelopes",
-    "Solid brass Sun & Moon crest stamp + letter opener",
+    "Solid brass Atelier Vellum crest stamp + letter opener",
     "Hand-dyed frayed silk ribbon & pressed botanicals",
   ],
   image: "/images/end-frame.jpg",
@@ -44,7 +44,7 @@ export const COLLECTION_PRODUCTS: Product[] = [
     description:
       "Precision-engraved solid brass seal paired with a weighted brass letter opener and two sticks of supple botanical-grade sealing wax.",
     details: [
-      "25mm deep-relief Sun & Moon brass die",
+      "25mm deep-relief Atelier Vellum brass die",
       "Turned antique-finish solid brass handle",
       "2 × flexible mauve & beeswax sealing sticks",
     ],
@@ -102,7 +102,7 @@ export const SUITE_PIECES: SuitePiece[] = [
     title: "Heirloom Brass Hardware",
     spec: "Unlacquered Brass · Engraved Crest",
     description:
-      "A weighty Sun & Moon wax seal stamp and balanced blade opener milled from solid brass that develops a warm patina with age.",
+      "A weighty Atelier Vellum wax seal stamp and balanced blade opener milled from solid brass that develops a warm patina with age.",
   },
   {
     number: "04",

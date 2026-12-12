@@ -504,7 +504,7 @@ export function ScrollUnboxingHero({
           <div className="w-full bg-gradient-to-b from-[#f5f2eb]/85 via-[#f5f2eb]/40 to-transparent px-6 pt-20 pb-8 text-center sm:pt-20">
             <div className="mx-auto max-w-4xl">
               <p className="font-sans text-[11px] font-medium uppercase tracking-[0.26em] text-[#8b7246] sm:text-xs">
-                Sun &amp; Moon · Autumn Press
+                Atelier Vellum · Autumn Press
               </p>
               <h1 className="mt-1.5 font-serif text-3xl font-normal leading-[1.08] tracking-[-0.015em] text-[#2c2420] sm:text-5xl md:text-[3.35rem]">
                 Unseal Something Worth Keeping

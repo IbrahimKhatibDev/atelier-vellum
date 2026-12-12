@@ -19,7 +19,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Sun & Moon — Luxury Handmade Botanical Stationery",
+  title: "Atelier Vellum — Luxury Handmade Botanical Stationery",
   description:
     "Small-batch 300gsm deckle-edge cotton correspondence suites, solid brass wax seals, hand-dyed habotai silk ribbon, and kiln-pressed botanicals.",
 };

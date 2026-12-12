@@ -18,7 +18,7 @@ export function Navbar() {
           href="#suites"
           className="font-serif text-xl font-normal tracking-[0.1em] text-[#2c2420] transition-opacity hover:opacity-80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8b7246] sm:text-2xl"
         >
-          Sun &amp; Moon
+          Atelier Vellum
         </a>
 
         <nav

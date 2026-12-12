@@ -17,7 +17,7 @@ const suiteItem: Omit<CartItem, "quantity"> = {
 const waxSealItem: Omit<CartItem, "quantity"> = {
   id: "heirloom-brass-wax-seal-kit",
   name: "Heirloom Brass Wax Seal Kit",
-  subtitle: "Engraved Sun & Moon Stamp + Opener",
+  subtitle: "Engraved Atelier Vellum Stamp + Opener",
   price: 36,
   image: "/frames/frame_0068.webp",
 };

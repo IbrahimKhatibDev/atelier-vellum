@@ -1,6 +1,6 @@
-# Sun & Moon — Luxury Handmade Botanical Stationery Storefront
+# Atelier Vellum — Luxury Handmade Botanical Stationery Storefront
 
-A scroll-animated Next.js App Router ecommerce storefront for **Sun & Moon**, built around an Apple-style **24fps HTML5 `<canvas>` unboxing sequence** (96 WebP frames extracted from a Google Flow / Omni 1.2 Flash studio clip) paired with an editorial luxury stationery catalog and accessible slide-over shopping bag.
+A scroll-animated Next.js App Router ecommerce storefront for **Atelier Vellum**, built around an Apple-style **24fps HTML5 `<canvas>` unboxing sequence** (96 WebP frames extracted from a Google Flow / Omni 1.2 Flash studio clip) paired with an editorial luxury stationery catalog and accessible slide-over shopping bag.
 
 ---
 
@@ -33,7 +33,7 @@ As visitors scroll down the `400vh` hero section, a single wax-sealed dusty-mauv
 
 Below the hero, the page flows seamlessly into:
 1. **What's Inside the Suite (`#craft`)** — 4-piece material craftsmanship breakdown with editorial serif numerals (`01`–`04`), material specs, and a complete-suite quick-add CTA.
-2. **Shop the Collection (`#collection`)** — 4 curated Sun & Moon products wired directly to the live shopping bag.
+2. **Shop the Collection (`#collection`)** — 4 curated Atelier Vellum products wired directly to the live shopping bag.
 3. **Accessible Slide-Over Cart Drawer** — Free-shipping progress indicator ($75 threshold), quantity steppers (`−` / `+`), item removal, clear bag, live subtotal, full keyboard focus trapping (`Tab` / `Shift+Tab`), `Escape` and backdrop dismissal, scroll locking, and a demo checkout summary state.
 
 ---
@@ -71,7 +71,7 @@ Google Fonts CSS variables (`--font-cormorant`, `--font-inter`) are bound in Tai
 ## Project Structure
 
 ```text
-sun-and-moon/
+atelier-vellum/
 ├── docs/
 │   └── superpowers/
 │       ├── specs/           # Approved architectural & visual design spec
@@ -229,6 +229,6 @@ Pure domain logic is covered by 21 Vitest unit tests (`npm test`):
 
 This project deploys out of the box to **Vercel** (recommended for Next.js):
 
-1. Import the GitHub repository (`IbrahimKhatibDev/sun-and-moon`) in Vercel.
+1. Import the GitHub repository (`IbrahimKhatibDev/atelier-vellum`) in Vercel.
 2. Leave the default Next.js build settings (`npm run build`, output `.next`).
 3. Deploy—`public/frames/*.webp` assets are served statically through the CDN edge cache.

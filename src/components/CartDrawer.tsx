@@ -158,7 +158,7 @@ export function CartDrawer() {
         <div className="flex items-center justify-between border-b border-[#2c2420]/10 px-6 py-5">
           <div>
             <p className="font-sans text-[10px] font-medium uppercase tracking-[0.22em] text-[#8b7246]">
-              Sun &amp; Moon Atelier
+              Atelier Vellum
             </p>
             <h2
               id={titleId}
