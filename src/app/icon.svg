@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <radialGradient id="wax-base" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#b5929a" />
+      <stop offset="55%" stop-color="#9c7a82" />
+      <stop offset="100%" stop-color="#7a5b63" />
+    </radialGradient>
+    <radialGradient id="wax-well" cx="62%" cy="66%" r="70%">
+      <stop offset="0%" stop-color="#96747c" />
+      <stop offset="100%" stop-color="#7f5f67" />
+    </radialGradient>
+  </defs>
+
+  <!-- Organic hand-pressed dusty mauve wax seal silhouette -->
+  <path
+    d="M32 3.2C40.4 3 49.1 5.6 54.6 11.7C59.8 17.5 61.3 25.6 60.5 33.4C59.7 41.3 56.6 49.5 50 54.6C43.7 59.5 35.1 61.4 27.1 60.3C19.2 59.2 11.4 55.6 7 48.9C2.6 42.3 2.3 33.5 4.2 25.7C6.1 18.1 10.6 11 17.5 7C21.9 4.5 27 3.3 32 3.2Z"
+    fill="url(#wax-base)"
+  />
+
+  <!-- Outer wax rim highlight & inner recessed stamp well -->
+  <circle cx="32" cy="32" r="23.5" stroke="#d4b9bf" stroke-opacity="0.45" stroke-width="1.25" />
+  <circle cx="32" cy="32" r="22" fill="url(#wax-well)" stroke="#684b52" stroke-opacity="0.45" stroke-width="1" />
+
+  <!-- Subtle brass crest star/dot above monogram -->
+  <circle cx="32" cy="15.5" r="1.75" fill="#e8d8ba" />
+
+  <!-- Crisp serif-inspired AV monogram in warm alabaster -->
+  <path
+    d="M17.5 41L24.25 22L31 41M19.8 35H28.7"
+    stroke="#fbf9f5"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M33 22L39.75 41L46.5 22"
+    stroke="#fbf9f5"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
